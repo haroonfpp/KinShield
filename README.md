@@ -1,9 +1,9 @@
 # KinShield – In-Law & Step-Family Romance Safeguard
 **Developer**: Haroon Rashid  
 **Publisher**: Gamuters (`https://gamuters.com`)  
-**Download Hub**: `https://download.gamuters.com/kinshield/`  
+**Download Hub**: `https://download.gamuters.com/`  
 **Target Game**: *The Sims 4* (Base Game Compatible)  
-**Patch Compatibility**: Patch 1.129.39+ (and all future patches)  
+**Patch Compatibility**: Patch 1.130.60+ (and all future patches)  
 **Category**: Script Mod (`.ts4script`)  
 **Dependencies**: None (100% standalone)  
 **Conflict Risk**: 0% (Pure runtime method injection; zero XML overrides)
@@ -89,7 +89,7 @@ KinShield works automatically in the background with zero setup. If you want to 
 
 ## 6. About the Developer & Portal
 
-* **Developer**: **Haroon Rashid** — Founder and Lead Editor of [Gamuters](https://gamuters.com), Android Game Developer (*Wordrix*), and Gaming Technology Analyst.
-* **Official Website**: [Gamuters (gamuters.com)](https://gamuters.com) — Read in-depth guides on *The Sims 4*, game patch analyses, and gaming technology news.
-* **Downloads Portal**: [Gamuters Downloads (download.gamuters.com)](https://download.gamuters.com) — Fast, clean, and malware-scanned game downloads, tools, and indie projects.
+* **Developer**: **Haroon Rashid** — [Founder and Lead Editor of Gamuters](https://gamuters.com/author/haroonfpp/), Android Game Developer (*Wordrix*), and Gaming Technology Analyst.
+* **Official Website**: [gamuters.com](https://gamuters.com) — Read in-depth guides on *The Sims 4*, game patch analyses, and gaming technology news.
+* **Downloads Portal**: [Gamuters Downloads](https://download.gamuters.com) — Fast, clean, and malware-scanned game downloads, tools, and indie projects.
 * **Bug Reports & Feedback**: Email `info@gamuters.com`.
